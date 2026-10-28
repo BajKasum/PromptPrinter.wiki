@@ -30,7 +30,7 @@ Fehlt etwas, das Finn nicht wissen kann, lässt er es als sichtbare Lücke im Pr
 
 ## Wie die App gebaut ist
 
-- **Technik:** Next.js 15 (App Router), React 19, TypeScript (strict), Supabase (Anmeldung, Datenbank mit Row Level Security), Tailwind 4, Vitest und Playwright, ausgeliefert auf Vercel.
+- **Technik:** Next.js 16 (App Router), React 19, TypeScript (strict), Supabase (Anmeldung, Datenbank mit Row Level Security), Tailwind 4, Vitest und Playwright, ausgeliefert auf Vercel.
 - **Modellzugang** läuft an einer einzigen Stelle (`src/server/llm/`). Routen sprechen nie direkt mit einem Anbieter.
 - **Schichten:** `src/app` (nur Routing), `src/features` (je Funktion ein Schnitt), `src/shell` (App-Rahmen), `src/server` (nie im Browser), `src/shared` (von überall nutzbar). Features kennen einander nicht. Ein Test hält die Schichtgrenzen fest.
 - **Qualität:** vor jedem Commit läuft dieselbe Kette wie in der CI (Audit, Typecheck, Lint, Test, Build). Dazu kommen Browser-Tests gegen einen lokalen Supabase-Stack.
