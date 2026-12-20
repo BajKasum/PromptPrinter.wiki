@@ -1,26 +1,26 @@
 # Skill /pp
 
-`/pp` ist ein Agent Skill für Claude Code. Er macht aus dem, was als Nächstes passieren soll, einen fertigen Auftrag für den Coding-Agenten: er liest das Gespräch, den Git-Stand, die Projektstruktur, die Regeldateien und die Dateien, die für die Aufgabe zählen, und das Modell des Agenten schreibt daraus den Auftrag. Er ändert nie eine Datei und führt nichts ohne ausdrückliches Ja aus. Kein Server, kein Konto, keine Telemetrie.
+`/pp` is an Agent Skill for Claude Code. It turns what should happen next into a finished work order for the coding agent: it reads the conversation, the git state, the project structure, the rule files and the files that matter for the task, and the agent's model writes the order from them. It never changes a file and runs nothing without an explicit yes. No server, no account, no telemetry.
 
-Er liegt im Ordner [`skill/`](https://github.com/BajKasum/PromptPrinter/tree/main/skill) des Haupt-Repos, der Skill selbst in `skill/pp/`.
+It lives in the [`skill/`](https://github.com/BajKasum/PromptPrinter/tree/main/skill) folder of the main repository, the skill itself in `skill/pp/`.
 
-## Gemessen und beendet
+## Measured and no longer developed
 
-Die Versionen 0.1.0 bis 0.3.0 wurden auf zwölf Aufgaben gegen eine Schwelle gemessen, die vorher feststand, und haben sie jedes Mal verfehlt: 84, 88 und 82 von 99 Fakten gefunden, verlangt waren 90. Den Auftrag zu schreiben kostete 21 bis 73 Prozent der Arbeit danach, das Ziel waren etwa 15. Bewertet hat Claude, nicht blind. In allen 36 Läufen hat `/pp` keine Datei und keine Funktion erfunden und vor dem Ja nichts geändert.
+Versions 0.1.0 to 0.3.0 were measured on twelve tasks against a bar that was fixed beforehand, and missed it every time: 84, 88 and 82 of 99 facts found where 90 were required. Writing the order cost 21 to 73 percent of the work that followed, the target was about 15. Claude did the rating, not blind. In all 36 runs `/pp` invented no file or function and changed nothing before the yes.
 
-Version 0.4.0 behebt Fehler, die eine Prüfung danach fand (unter anderem Geheimnisse, die durch die Schwärzung rutschten), und ist nicht mehr gemessen. Der Skill wird nicht weiterentwickelt und bleibt mit seiner Messung, wie er ist. Die Zahlen im Einzelnen: [skill/README.md](https://github.com/BajKasum/PromptPrinter/blob/main/skill/README.md) und [skill/eval/](https://github.com/BajKasum/PromptPrinter/tree/main/skill/eval).
+Version 0.4.0 fixes defects that a later review found (among them secrets that got through the redaction), and 0.4.1 fixes two more. Neither was measured. The skill is no longer developed, apart from security fixes, and stays as it is together with its measurement. The numbers in detail: [skill/README.md](https://github.com/BajKasum/PromptPrinter/blob/main/skill/README.md) and [skill/eval/](https://github.com/BajKasum/PromptPrinter/tree/main/skill/eval).
 
-## Installieren
+## Install
 
-Aus einem Klon des Repos (Node 22 oder neuer), mit der aktuellen Fassung 0.4.0:
+From a clone of the repository (Node 22 or newer):
 
 ```bash
 git clone --depth 1 https://github.com/BajKasum/PromptPrinter.git
 node PromptPrinter/skill/install.mjs
 ```
 
-Der Installer legt den Skill nach `~/.claude/skills/pp`. Von Hand geht es auch: den Ordner `skill/pp/` dorthin kopieren. Danach in Claude Code `/pp` und was als Nächstes passieren soll.
+The installer puts the skill into `~/.claude/skills/pp`. You can also copy the folder `skill/pp/` there by hand. Then type `/pp` in Claude Code, followed by what should happen next.
 
-Auf [promptprinter.app/skill](https://promptprinter.app/skill) gibt es die gemessene Fassung 0.3.0 als ZIP mit Prüfsumme.
+[promptprinter.app/skill](https://promptprinter.app/skill) offers version 0.4.1 as a ZIP with a checksum.
 
-Zurück zur [Startseite](Home).
+Back to the [start page](Home).

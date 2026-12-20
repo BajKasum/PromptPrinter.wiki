@@ -1,12 +1,12 @@
 **PromptPrinter**
 
-- [Startseite](Home)
-- [Selbst betreiben](Selbst-betreiben)
-- [Terminal-App und MCP](Terminal-App-und-MCP)
+- [Home](Home)
+- [Self-hosting](Self-hosting)
+- [Terminal app and MCP](Terminal-app-and-MCP)
 - [Skill /pp](Skill-pp)
 
 **Links**
 
 - [Demo: promptprinter.app](https://promptprinter.app)
-- [Quellcode](https://github.com/BajKasum/PromptPrinter)
-- [Hilfe](https://promptprinter.app/docs)
+- [Source code](https://github.com/BajKasum/PromptPrinter)
+- [Help](https://promptprinter.app/docs)
